@@ -1,0 +1,34 @@
+{
+  "name": "workerd-termux",
+  "version": "1.0.0",
+  "description": "Run Cloudflare workerd and wrangler natively on Termux (Android aarch64) using prebuilt -notcmalloc binaries and a glibc patchelf layer.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "termux",
+    "android",
+    "aarch64",
+    "cloudflare",
+    "workerd",
+    "wrangler",
+    "cloudflare-workers",
+    "miniflare"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "wrangler dev --local",
+    "deploy": "wrangler deploy",
+    "setup": "node scripts/setup-workerd.cjs",
+    "setup:workerd": "node scripts/setup-workerd.cjs",
+    "postinstall": "node scripts/fix-workerd-termux.cjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.131.1"
+  },
+  "overrides": {
+    "workerd": "1.20260911.1"
+  }
+}

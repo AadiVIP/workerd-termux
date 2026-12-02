@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Wrangler local state (Durable Objects, KV, D1, R2)
+.wrangler/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Downloaded / built binaries - never commit these.
+# scripts/setup-workerd.cjs fetches and SHA-256 verifies them on install.
+*.bin
+*.tgz
+*.tar.gz
+*.gz
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp

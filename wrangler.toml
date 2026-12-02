@@ -1,0 +1,7 @@
+name = "workerd-termux"
+main = "src/index.js"
+# Must not exceed the newest date supported by the pinned workerd build
+# (workerd 2026-09-11 accepts up to 2026-09-18).
+compatibility_date = "2026-09-11"
+
+workers_dev = true
